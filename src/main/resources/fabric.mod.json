@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "donutah",
+  "version": "${version}",
+  "name": "Donut AH (Singleplayer)",
+  "description": "DonutSMP-style auction house for singleplayer. Bots list items over time, you can sell yours.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["uz.donutah.DonutAh"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
